@@ -72,9 +72,8 @@ Braintrust is an enterprise-grade AI observability and evaluation platform for t
 
 Everything profiled for Braintrust is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/braintrust/](https://apis.io/providers/braintrust/)** — or go straight to one of the APIs or properties below.
 
-### APIs (29)
+### APIs (33)
 
-- [Braintrust API](https://apis.io/apis/braintrust/braintrust-api/) — The Braintrust REST API provides programmatic access to projects, experiments, datasets, prompts, functions, logs, and organization resources. It supports…
 - [Braintrust AiSecrets API](https://apis.io/apis/braintrust/braintrust-aisecrets-api/) — The AiSecrets API from Braintrust — 2 operation(s) for aisecrets.
 - [Braintrust CORS API](https://apis.io/apis/braintrust/braintrust-cors-api/) — The CORS API from Braintrust — 65 operation(s) for cors.
 - [Braintrust CrossObject API](https://apis.io/apis/braintrust/braintrust-crossobject-api/) — The CrossObject API from Braintrust — 1 operation(s) for crossobject.
@@ -98,11 +97,16 @@ Everything profiled for Braintrust is published on APIs.io rather than in this r
 - [Braintrust Users API](https://apis.io/apis/braintrust/braintrust-users-api/) — The Users API from Braintrust — 2 operation(s) for users.
 - [Braintrust Views API](https://apis.io/apis/braintrust/braintrust-views-api/) — The Views API from Braintrust — 2 operation(s) for views.
 - [Braintrust Acls API](https://apis.io/apis/braintrust/braintrust-acls-api/) — The Acls API from Braintrust — 4 operation(s) for acls.
-- [Braintrust API Keys API](https://apis.io/apis/braintrust/braintrust-api-keys-api/) — The API Keys API from Braintrust — 2 operation(s) for api keys.
-- [Braintrust Env Vars API](https://apis.io/apis/braintrust/braintrust-env-vars-api/) — The Env Vars API from Braintrust — 2 operation(s) for env vars.
-- [Braintrust MCP Servers API](https://apis.io/apis/braintrust/braintrust-mcp-servers-api/) — The MCP Servers API from Braintrust — 2 operation(s) for mcp servers.
-- [Braintrust Project Tags API](https://apis.io/apis/braintrust/braintrust-project-tags-api/) — The Project Tags API from Braintrust — 2 operation(s) for project tags.
-- [Braintrust Service Tokens API](https://apis.io/apis/braintrust/braintrust-service-tokens-api/) — The Service Tokens API from Braintrust — 2 operation(s) for service tokens.
+- [Braintrust Agents API](https://apis.io/apis/braintrust/braintrust-agents-api/) — The Agents API from Braintrust — 2 operation(s) for agents.
+- [Braintrust Org Automations API](https://apis.io/apis/braintrust/braintrust-orgautomations-api/) — The OrgAutomations API from Braintrust — 2 operation(s) for orgautomations.
+- [Braintrust Project Groups API](https://apis.io/apis/braintrust/braintrust-projectgroups-api/) — The ProjectGroups API from Braintrust — 2 operation(s) for projectgroups.
+- [Braintrust Custom Columns API](https://apis.io/apis/braintrust/braintrust-customcolumns-api/) — The CustomColumns API from Braintrust, for customcolumns.
+- [Braintrust Ingest keys API](https://apis.io/apis/braintrust/braintrust-ingest-keys-api/) — The Ingest keys API from Braintrust, for ingest keys.
+- [Braintrust API Keys API](https://apis.io/apis/braintrust/braintrust-api-keys-api/) — The API Keys API from Braintrust, for api keys.
+- [Braintrust Env Vars API](https://apis.io/apis/braintrust/braintrust-env-vars-api/) — The Env Vars API from Braintrust, for env vars.
+- [Braintrust MCP Servers API](https://apis.io/apis/braintrust/braintrust-mcp-servers-api/) — The MCP Servers API from Braintrust, for mcp servers.
+- [Braintrust Project Tags API](https://apis.io/apis/braintrust/braintrust-project-tags-api/) — The Project Tags API from Braintrust, for project tags.
+- [Braintrust Service Tokens API](https://apis.io/apis/braintrust/braintrust-service-tokens-api/) — The Service Tokens API from Braintrust, for service tokens.
 
 ### Published properties
 
@@ -119,6 +123,43 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Braintrust Agentic Access](https://apis.io/agentic-access/braintrust/braintrust-agentic-access/)
+
+#### JSON Schema (83)
+
+The data models the API reads and writes.
+
+- [Acl](https://apis.io/schemas/braintrust/braintrust-acl/)
+- [AclBatchUpdateRequest](https://apis.io/schemas/braintrust/braintrust-acl-batch-update-request/)
+- [AclBatchUpdateResponse](https://apis.io/schemas/braintrust/braintrust-acl-batch-update-response/)
+- [AclItem](https://apis.io/schemas/braintrust/braintrust-acl-item/)
+- [Agent](https://apis.io/schemas/braintrust/braintrust-agent/)
+- [AISecret](https://apis.io/schemas/braintrust/braintrust-aisecret/)
+- [ApiKey](https://apis.io/schemas/braintrust/braintrust-api-key/)
+- [CreateAgent](https://apis.io/schemas/braintrust/braintrust-create-agent/)
+- [CreateAISecret](https://apis.io/schemas/braintrust/braintrust-create-aisecret/)
+- [CreateDataset](https://apis.io/schemas/braintrust/braintrust-create-dataset/)
+- [CreateDatasetSnapshot](https://apis.io/schemas/braintrust/braintrust-create-dataset-snapshot/)
+- [CreateEnvironment](https://apis.io/schemas/braintrust/braintrust-create-environment/)
+- [CreateExperiment](https://apis.io/schemas/braintrust/braintrust-create-experiment/)
+- [CreateFunction](https://apis.io/schemas/braintrust/braintrust-create-function/)
+- [CreateGroup](https://apis.io/schemas/braintrust/braintrust-create-group/)
+- [CreateMCPServer](https://apis.io/schemas/braintrust/braintrust-create-mcpserver/)
+- [CreateOrgAutomation](https://apis.io/schemas/braintrust/braintrust-create-org-automation/)
+- [CreateProject](https://apis.io/schemas/braintrust/braintrust-create-project/)
+- [CreateProjectAutomation](https://apis.io/schemas/braintrust/braintrust-create-project-automation/)
+- [CreateProjectGroup](https://apis.io/schemas/braintrust/braintrust-create-project-group/)
+- [CreateProjectScore](https://apis.io/schemas/braintrust/braintrust-create-project-score/)
+- [CreateProjectTag](https://apis.io/schemas/braintrust/braintrust-create-project-tag/)
+- [CreatePrompt](https://apis.io/schemas/braintrust/braintrust-create-prompt/)
+- [CreateRole](https://apis.io/schemas/braintrust/braintrust-create-role/)
+- [CreateSpanIFrame](https://apis.io/schemas/braintrust/braintrust-create-span-iframe/)
+- …and 58 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Braintrust Context](https://apis.io/jsonld/braintrust/braintrust-context/)
 
 #### Collections (29)
 
@@ -151,6 +192,43 @@ Postman and Open Collection request collections.
 - [Braintrust Acls Roles API](https://apis.io/collections/braintrust/open-braintrust-roles-api/)
 - …and 4 more published on APIs.io
 
+#### Overlays (33)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Braintrust Acls Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-acls-api-phrasing-overlay/)
+- [Braintrust Agents Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-agents-api-phrasing-overlay/)
+- [Braintrust Aisecrets Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-aisecrets-api-phrasing-overlay/)
+- [Braintrust Api Keys Api Certification Overlay](https://apis.io/overlays/braintrust/braintrust-api-keys-api-certification-overlay/)
+- [Braintrust Api Keys Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-api-keys-api-phrasing-overlay/)
+- [Braintrust Cors Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-cors-api-phrasing-overlay/)
+- [Braintrust Crossobject Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-crossobject-api-phrasing-overlay/)
+- [Braintrust Datasets Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-datasets-api-phrasing-overlay/)
+- [Braintrust Datasetsnapshots Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-datasetsnapshots-api-phrasing-overlay/)
+- [Braintrust Env Vars Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-env-vars-api-phrasing-overlay/)
+- [Braintrust Environments Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-environments-api-phrasing-overlay/)
+- [Braintrust Evals Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-evals-api-phrasing-overlay/)
+- [Braintrust Experiments Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-experiments-api-phrasing-overlay/)
+- [Braintrust Functions Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-functions-api-phrasing-overlay/)
+- [Braintrust Groups Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-groups-api-phrasing-overlay/)
+- [Braintrust Logs Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-logs-api-phrasing-overlay/)
+- [Braintrust Mcp Servers Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-mcp-servers-api-phrasing-overlay/)
+- [Braintrust Organizations Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-organizations-api-phrasing-overlay/)
+- [Braintrust Orgautomations Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-orgautomations-api-phrasing-overlay/)
+- [Braintrust Other Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-other-api-phrasing-overlay/)
+- [Braintrust Project Tags Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-project-tags-api-phrasing-overlay/)
+- [Braintrust Projectautomations Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-projectautomations-api-phrasing-overlay/)
+- [Braintrust Projectgroups Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-projectgroups-api-phrasing-overlay/)
+- [Braintrust Projects Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-projects-api-phrasing-overlay/)
+- [Braintrust Projectscores Api Phrasing Overlay](https://apis.io/overlays/braintrust/braintrust-projectscores-api-phrasing-overlay/)
+- …and 8 more published on APIs.io
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Braintrust API Rules](https://apis.io/rules/braintrust/braintrust-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -158,11 +236,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Braintrust Authentication](https://apis.io/security/braintrust/braintrust-authentication/)
 - [Braintrust Domain Security](https://apis.io/security/braintrust/braintrust-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Braintrust Plans Pricing](https://apis.io/plans/braintrust/braintrust-plans-pricing/)
+- [Braintrust Price Estimates](https://apis.io/plans/braintrust/braintrust-price-estimates/)
 
 #### Rate limits (1)
 
@@ -182,12 +261,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.braintrust.dev)
 - [Documentation](https://www.braintrust.dev/docs)
+- [Getting started](https://docs.braintrust.dev/sdks/typescript/quickstart)
+- [API reference](https://docs.braintrust.dev/reference)
 - [Pricing](https://www.braintrust.dev/pricing)
 - [Changelog](https://www.braintrust.dev/changelog)
 - [Blog](https://www.braintrust.dev/blog)
 - [Terms of service](https://www.braintrust.dev/legal/terms)
 - [Privacy policy](https://www.braintrust.dev/legal/privacy)
 - [GitHub](https://github.com/braintrustdata)
+- [Status](https://status.braintrust.dev/)
 
 ## API Evangelist rating
 
