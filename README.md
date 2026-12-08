@@ -72,8 +72,9 @@ Braintrust is an enterprise-grade AI observability and evaluation platform for t
 
 Everything profiled for Braintrust is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/braintrust/](https://apis.io/providers/braintrust/)** — or go straight to one of the APIs or properties below.
 
-### APIs (33)
+### APIs (34)
 
+- [Braintrust Main API](https://apis.io/apis/braintrust/braintrust-main-api/) — Primary Braintrust API covering core endpoints.
 - [Braintrust AiSecrets API](https://apis.io/apis/braintrust/braintrust-aisecrets-api/) — The AiSecrets API from Braintrust — 2 operation(s) for aisecrets.
 - [Braintrust CORS API](https://apis.io/apis/braintrust/braintrust-cors-api/) — The CORS API from Braintrust — 65 operation(s) for cors.
 - [Braintrust CrossObject API](https://apis.io/apis/braintrust/braintrust-crossobject-api/) — The CrossObject API from Braintrust — 1 operation(s) for crossobject.
@@ -102,11 +103,11 @@ Everything profiled for Braintrust is published on APIs.io rather than in this r
 - [Braintrust Project Groups API](https://apis.io/apis/braintrust/braintrust-projectgroups-api/) — The ProjectGroups API from Braintrust — 2 operation(s) for projectgroups.
 - [Braintrust Custom Columns API](https://apis.io/apis/braintrust/braintrust-customcolumns-api/) — The CustomColumns API from Braintrust, for customcolumns.
 - [Braintrust Ingest keys API](https://apis.io/apis/braintrust/braintrust-ingest-keys-api/) — The Ingest keys API from Braintrust, for ingest keys.
-- [Braintrust API Keys API](https://apis.io/apis/braintrust/braintrust-api-keys-api/) — The API Keys API from Braintrust, for api keys.
-- [Braintrust Env Vars API](https://apis.io/apis/braintrust/braintrust-env-vars-api/) — The Env Vars API from Braintrust, for env vars.
-- [Braintrust MCP Servers API](https://apis.io/apis/braintrust/braintrust-mcp-servers-api/) — The MCP Servers API from Braintrust, for mcp servers.
-- [Braintrust Project Tags API](https://apis.io/apis/braintrust/braintrust-project-tags-api/) — The Project Tags API from Braintrust, for project tags.
-- [Braintrust Service Tokens API](https://apis.io/apis/braintrust/braintrust-service-tokens-api/) — The Service Tokens API from Braintrust, for service tokens.
+- [Braintrust API Keys API](https://apis.io/apis/braintrust/braintrust-api-keys-api/) — The API Keys API from Braintrust — 2 operation(s) for api keys.
+- [Braintrust Env Vars API](https://apis.io/apis/braintrust/braintrust-env-vars-api/) — The Env Vars API from Braintrust — 2 operation(s) for env vars.
+- [Braintrust MCP Servers API](https://apis.io/apis/braintrust/braintrust-mcp-servers-api/) — The MCP Servers API from Braintrust — 2 operation(s) for mcp servers.
+- [Braintrust Project Tags API](https://apis.io/apis/braintrust/braintrust-project-tags-api/) — The Project Tags API from Braintrust — 2 operation(s) for project tags.
+- [Braintrust Service Tokens API](https://apis.io/apis/braintrust/braintrust-service-tokens-api/) — The Service Tokens API from Braintrust — 2 operation(s) for service tokens.
 
 ### Published properties
 
@@ -124,7 +125,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Braintrust Agentic Access](https://apis.io/agentic-access/braintrust/braintrust-agentic-access/)
 
-#### JSON Schema (83)
+#### JSON Schema (87)
 
 The data models the API reads and writes.
 
@@ -137,6 +138,7 @@ The data models the API reads and writes.
 - [ApiKey](https://apis.io/schemas/braintrust/braintrust-api-key/)
 - [CreateAgent](https://apis.io/schemas/braintrust/braintrust-create-agent/)
 - [CreateAISecret](https://apis.io/schemas/braintrust/braintrust-create-aisecret/)
+- [CreateCustomColumn](https://apis.io/schemas/braintrust/braintrust-create-custom-column/)
 - [CreateDataset](https://apis.io/schemas/braintrust/braintrust-create-dataset/)
 - [CreateDatasetSnapshot](https://apis.io/schemas/braintrust/braintrust-create-dataset-snapshot/)
 - [CreateEnvironment](https://apis.io/schemas/braintrust/braintrust-create-environment/)
@@ -152,8 +154,7 @@ The data models the API reads and writes.
 - [CreateProjectTag](https://apis.io/schemas/braintrust/braintrust-create-project-tag/)
 - [CreatePrompt](https://apis.io/schemas/braintrust/braintrust-create-prompt/)
 - [CreateRole](https://apis.io/schemas/braintrust/braintrust-create-role/)
-- [CreateSpanIFrame](https://apis.io/schemas/braintrust/braintrust-create-span-iframe/)
-- …and 58 more published on APIs.io
+- …and 62 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -264,6 +265,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://docs.braintrust.dev/sdks/typescript/quickstart)
 - [API reference](https://docs.braintrust.dev/reference)
 - [Pricing](https://www.braintrust.dev/pricing)
+- [Support](https://support.braintrust.dev/)
 - [Changelog](https://www.braintrust.dev/changelog)
 - [Blog](https://www.braintrust.dev/blog)
 - [Terms of service](https://www.braintrust.dev/legal/terms)
@@ -273,18 +275,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 44.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
-| Contract quality | 53.8 |
-| Contract governance | 0.0 |
-| Operational transparency | 23.7 |
+| Discoverability | 75.0 |
+| Contract quality | 63.5 |
+| Contract governance | 13.6 |
+| Operational transparency | 23.8 |
 | Developer ergonomics | 52.4 |
 | Access clarity | 55.3 |
 
-**Agent readiness 52.4** — agent-ready (gated down from agent-native)
+**Agent readiness 49.3** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -295,7 +297,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | — |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -309,8 +311,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.9** — AI & Biometrics
+**Regulatory alignment 5.5** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/braintrust/](https://apis.io/providers/braintrust/).
 
